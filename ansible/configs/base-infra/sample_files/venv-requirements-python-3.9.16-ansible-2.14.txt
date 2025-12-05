@@ -1,5 +1,5 @@
 adal==1.2.7
-ansible==7.2.0
+ansible==12.2.0
 ansible-core==2.14.2
 antlr4-python3-runtime==4.9.3
 appdirs==1.4.4
