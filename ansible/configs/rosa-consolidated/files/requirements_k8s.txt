@@ -36,5 +36,5 @@ resolvelib==1.0.1
 rsa==4.7.2
 s3transfer==0.6.2
 six==1.16.0
-urllib3==1.26.16
+urllib3==2.6.0
 websocket-client==1.6.3
