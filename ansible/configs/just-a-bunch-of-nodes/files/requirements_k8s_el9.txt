@@ -1,7 +1,7 @@
 # ansible==9.3.0 # Does not work with Python 3.9
 # ansible-core==2.16.4
 # importlib-resources==6.3.1
-ansible==8.7.0
+ansible==12.2.0
 ansible-core==2.15.9
 importlib-resources==5.0.7
 
