@@ -257,7 +257,7 @@ toml==0.10.2
 tomli==2.0.1
 typing_extensions==4.5.0
 unicodecsv==0.14.1
-urllib3==1.26.14
+urllib3==2.6.3
 urllib3-secure-extra==0.1.0
 vsts==0.1.17
 vsts-cd-manager==1.0.2
