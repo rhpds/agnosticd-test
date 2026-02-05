@@ -199,7 +199,7 @@ pluggy==1.0.0
 portalocker==2.7.0
 prettytable==3.6.0
 prompt-toolkit==3.0.37
-protobuf==4.22.0
+protobuf==5.29.6
 psutil==5.9.4
 py==1.11.0
 pyasn1==0.4.8
