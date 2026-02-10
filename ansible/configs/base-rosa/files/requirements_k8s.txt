@@ -71,7 +71,7 @@ cliff==3.9.0
 cmd2==2.1.2
 colorama==0.4.3
 configparser==5.0.2
-cryptography==3.3.2
+cryptography==46.0.5
 debtcollector==2.2.0
 decorator==5.0.9
 distro==1.6.0
